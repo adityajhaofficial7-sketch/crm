@@ -1,0 +1,2 @@
+# Daily at 06:00 (crontab -e)
+0 6 * * * cd /path/to/bellhaven-sync && /usr/bin/python3 pipeline.py >> pipeline.log 2>&1

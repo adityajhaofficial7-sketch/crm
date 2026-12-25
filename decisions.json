@@ -1,0 +1,132 @@
+{
+  "436778874720": {
+    "decision": "approved",
+    "title": "Create account: Amberly Manor",
+    "at": "2026-12-25T18:59:50.884643+00:00"
+  },
+  "cc1c7f479563": {
+    "decision": "approved",
+    "title": "Fix name: Bellhaven of Sycamore Ridge",
+    "at": "2026-12-25T19:00:56.191236+00:00"
+  },
+  "c0cba8b4ce7b": {
+    "decision": "approved",
+    "title": "Create account: Bellhaven at Union Square",
+    "at": "2026-12-25T19:01:55.855933+00:00"
+  },
+  "2c236883e9ef": {
+    "decision": "approved",
+    "title": "Fix parent_id: Bellhaven Crossings of Lima",
+    "at": "2026-12-25T19:02:36.816272+00:00"
+  },
+  "80676f6a3a05": {
+    "decision": "approved",
+    "title": "Mark duplicate: Cedar Trail of Monroe -> Bellhaven Gardens of Monroe",
+    "at": "2026-12-25T19:03:17.878584+00:00"
+  },
+  "6fb7020bd99d": {
+    "decision": "approved",
+    "title": "Mark duplicate: Monroe Gardens Care Center -> Bellhaven Gardens of Monroe",
+    "at": "2026-12-25T19:04:37.237475+00:00"
+  },
+  "fa040bfc026b": {
+    "decision": "approved",
+    "title": "Fix name: Bellhaven Health Care Center of Ashland",
+    "at": "2026-12-25T19:05:04.934376+00:00"
+  },
+  "0755291f7c21": {
+    "decision": "approved",
+    "title": "Fix parent_id: Bellhaven Meadows of Findlay",
+    "at": "2026-12-25T19:05:27.231208+00:00"
+  },
+  "6f08ae2a85da": {
+    "decision": "approved",
+    "title": "Create account: Bellhaven of Batavia",
+    "at": "2026-12-25T19:05:44.998014+00:00"
+  },
+  "f492a1c84190": {
+    "decision": "approved",
+    "title": "Create account: Bellhaven of Carlisle",
+    "at": "2026-12-25T19:06:02.927579+00:00"
+  },
+  "f53acc0339d3": {
+    "decision": "approved",
+    "title": "Fix name: Riverbend Manor Care Center",
+    "at": "2026-12-25T19:06:18.673208+00:00"
+  },
+  "ed82ae7fe8e2": {
+    "decision": "approved",
+    "title": "Fix name: Chesterton Senior Commons",
+    "at": "2026-12-25T19:06:34.473578+00:00"
+  },
+  "4258d752bc9a": {
+    "decision": "approved",
+    "title": "Mark duplicate: Kettering Senior Campus -> Kettering Nursing & Rehabilitation",
+    "at": "2026-12-25T19:07:07.241402+00:00"
+  },
+  "a8c7394035fc": {
+    "decision": "approved",
+    "title": "Mark duplicate: Kettering Care Centre -> Kettering Nursing & Rehabilitation",
+    "at": "2026-12-25T19:07:23.071446+00:00"
+  },
+  "ad3b40b901c8": {
+    "decision": "approved",
+    "title": "Fix name, parent_id: Kettering Nursing & Rehabilitation",
+    "at": "2026-12-25T19:07:45.347677+00:00"
+  },
+  "3c0893cf6973": {
+    "decision": "approved",
+    "title": "Change of ownership: Bellhaven of Marietta",
+    "at": "2026-12-25T19:08:08.069717+00:00"
+  },
+  "ab6684fd7e2c": {
+    "decision": "approved",
+    "title": "Mark duplicate: Bellhaven of Owosso -> Bellhaven of Owosso",
+    "at": "2026-12-25T19:08:23.147731+00:00"
+  },
+  "f3f73e9fbec9": {
+    "decision": "approved",
+    "title": "Mark duplicate: Harborview Nursing & Rehab of Port Clinton -> Bellhaven of Port Clinton",
+    "at": "2026-12-25T19:08:44.601800+00:00"
+  },
+  "1a85a9572495": {
+    "decision": "approved",
+    "title": "Fix billing_zip: Bellhaven of Portsmouth",
+    "at": "2026-12-25T19:08:58.367966+00:00"
+  },
+  "862f8e3cf037": {
+    "decision": "approved",
+    "title": "Change of ownership: Bellhaven of Tiffin",
+    "at": "2026-12-25T19:10:01.613618+00:00"
+  },
+  "bebb888ebf80": {
+    "decision": "approved",
+    "title": "Fix name, parent_id: Cedar Trail of Zanesville",
+    "at": "2026-12-25T19:10:23.242253+00:00"
+  },
+  "de6cc92e1b68": {
+    "decision": "approved",
+    "title": "Mark duplicate: Harborview Shores of Erie -> Bellhaven Shores of Erie",
+    "at": "2026-12-25T19:10:43.992420+00:00"
+  },
+  "94791ac27e90": {
+    "decision": "approved",
+    "title": "Fix name: Sunny Acres Retirement Home",
+    "at": "2026-12-25T19:11:01.716489+00:00"
+  },
+  "8c5ffa0a1e30": {
+    "decision": "approved",
+    "title": "Sold: link Bellhaven of Sandusky -> Millstone Care of Sandusky",
+    "at": "2026-12-25T19:11:32.093740+00:00"
+  },
+  "2542926335bb": {
+    "decision": "approved",
+    "title": "Flag for review: Bellhaven Care Center of Alliance",
+    "at": "2026-12-25T19:22:38.240111+00:00"
+  },
+  "a2603ce7d9b7": {
+    "decision": "approved",
+    "title": "Flag for review: Bellhaven of Coldwater",
+    "at": "2026-12-25T19:22:40.912706+00:00"
+  }
+}
